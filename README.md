@@ -39,7 +39,7 @@ Docker Compose starts the web app and a MongoDB database with a saved data volum
 
 ## Limitations
 - The Snyk step reports problems but does not stop the build.
-- The deploy stage starts the application on the machine that runs Jenkins. It does not deploy to a cloud service.
+- The Deploy stage starts the application with Docker Compose on the Jenkins machine, as a test environment.
 
 ## Tech
 Node.js, Express, MongoDB, Mongoose, EJS, Materialize CSS, express-session, bcrypt, Nodemailer, Socket.IO, Docker, Docker Compose, Jenkins, SonarCloud, Snyk, Mocha, Chai, Cypress
